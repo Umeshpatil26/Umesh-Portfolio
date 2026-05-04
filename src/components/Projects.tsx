@@ -17,7 +17,7 @@ const projects = [
     image: 'Portfolio Screenshot.png',
     tags: ['React', 'Tailwind CSS', 'TypeScript'],
     github: 'https://github.com/Umeshpatil26/Umesh-Portfolio',
-    live: 'https://umesh-portfolio-weld.vercel.app',
+    live: 'https://umesh-portfolio-bb24.vercel.app',
   }
 ];
 
